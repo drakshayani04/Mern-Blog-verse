@@ -25,10 +25,10 @@ const SignUp = () => {
                     <p>I agree to the Terms of Service and Privacy Policy</p>
                 </div>
                 
-                <button className="font-semibold rounded-xl w-[90%] bg-purple-500 border-1 text-white py-4 px-3 mt-4">Create account</button>
+                <button className="font-semibold rounded-xl w-[90%] bg-purple-500 border-1 text-white py-4 px-3 mt-4 ">Create account</button>
             <div className="border-[0.5px] border-gray-400 w-[90%] mt-4 ">
-                 <p className="text-gray-600 font-semibold wt-90% mt-4 ">Already have an account?<span className="text-purple-600 ">Sign here</span></p>
-            <button className="text-semibold text-gray-700 font-semibold hover:bg-gray-400 w-[90%] cursor-pointer rounded-xl">Back to Home</button>
+                 <p className="text-gray-600 font-semibold ">Already have an account?<span className="text-purple-600 ">Sign here</span></p>
+            <button className="text-semibold text-gray-700 font-semibold hover:bg-gray-200 w-[90%] cursor-pointer rounded-xl py-4">Back to Home</button>
             </div>
 
             </form>
